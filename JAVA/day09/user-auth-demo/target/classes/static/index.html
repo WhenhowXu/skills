@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户认证系统</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>用户认证系统</h1>
+        
+        <!-- 选项卡 -->
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="login">登录</button>
+            <button class="tab-btn" data-tab="register">注册</button>
+        </div>
+        
+        <!-- 登录表单 -->
+        <div class="tab-content active" id="login">
+            <h2>用户登录</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginUsername">用户名</label>
+                    <input type="text" id="loginUsername" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">密码</label>
+                    <input type="password" id="loginPassword" required>
+                </div>
+                <button type="submit" class="btn">登录</button>
+            </form>
+            <div id="loginMessage" class="message"></div>
+        </div>
+        
+        <!-- 注册表单 -->
+        <div class="tab-content" id="register">
+            <h2>用户注册</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="registerUsername">用户名</label>
+                    <input type="text" id="registerUsername" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerPassword">密码</label>
+                    <input type="password" id="registerPassword" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">邮箱</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="fullName">姓名</label>
+                    <input type="text" id="fullName" required>
+                </div>
+                <button type="submit" class="btn">注册</button>
+            </form>
+            <div id="registerMessage" class="message"></div>
+        </div>
+        
+        <!-- 登录成功后显示 -->
+        <div class="tab-content" id="success">
+            <h2>登录成功</h2>
+            <div id="userInfo" class="user-info"></div>
+            <button id="logoutBtn" class="btn">退出登录</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

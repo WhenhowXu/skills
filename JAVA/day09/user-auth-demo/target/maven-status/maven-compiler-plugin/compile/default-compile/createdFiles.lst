@@ -1,0 +1,8 @@
+com\example\userauth\service\UserService.class
+com\example\userauth\model\User$UserBuilder.class
+com\example\userauth\model\User.class
+com\example\userauth\controller\UserController$LoginRequest.class
+com\example\userauth\UserAuthApplication.class
+com\example\userauth\controller\UserController.class
+com\example\userauth\config\CorsConfig.class
+com\example\userauth\repository\UserRepository.class
