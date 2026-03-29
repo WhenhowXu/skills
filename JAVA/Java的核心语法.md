@@ -255,14 +255,13 @@ public class Dog extends Animal {
         System.out.println("汪汪汪");
     }
 }
+
 ```
 
 3. 多态（Polymorphism）：同一个方法，不同的对象执行不同的行为。
 
 ```java
-// 父类引用指向子类对象
-Animal animal = new Dog("旺财");
-animal.eat();  // 调用子类重写的方法
+
 
 // 方法重载（编译时多态）
 public class Calculator {
